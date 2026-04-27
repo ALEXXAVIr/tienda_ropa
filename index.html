@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a0a0f" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="HYPE – Ropa juvenil moderna y auténtica. Descubre las últimas tendencias en moda urbana y streetwear." />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="HYPE | Ropa Juvenil" />
+    <meta property="og:description" content="Ropa urbana y streetwear diseñada para los que se atreven a destacar. Calidad real, estilo sin límites." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+
+    <!-- Performance: preconnect to all external origins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+
+    <!-- Fonts via link tag (faster than CSS @import) -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap"
+    />
+
+    <title>HYPE | Ropa Juvenil</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- ========== NAVBAR ========== -->
+    <header id="header">
+      <nav id="navbar" aria-label="Navegación principal">
+        <a href="#hero" id="logo" aria-label="HYPE – Inicio">HYPE</a>
+
+        <button id="menu-toggle" aria-controls="nav-menu" aria-expanded="false" aria-label="Abrir menú">
+          &#9776;
+        </button>
+
+        <ul id="nav-menu" role="list">
+          <li><a href="#hero">Inicio</a></li>
+          <li><a href="#products">Productos</a></li>
+          <li><a href="#features">Nosotros</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Contacto</a></li>
+        </ul>
+
+        <a href="#products" id="nav-cta">Comprar ahora</a>
+      </nav>
+    </header>
+
+    <main>
+
+      <!-- ========== HERO ========== -->
+      <section id="hero" aria-labelledby="hero-title">
+        <div id="hero-content">
+          <span id="hero-badge">Nueva colección 2026</span>
+          <h1 id="hero-title">Viste diferente.<br />Sé auténtico.</h1>
+          <p id="hero-subtitle">
+            Ropa urbana y streetwear diseñada para los que se atreven a destacar.
+            Calidad real, estilo sin límites.
+          </p>
+          <div id="hero-actions">
+            <a href="#products" id="hero-btn-primary">Ver colección</a>
+            <a href="#features" id="hero-btn-secondary">Conocer más</a>
+          </div>
+        </div>
+        <div id="hero-visual" aria-hidden="true">
+          <!-- Imagen o ilustración principal del hero -->
+          <img id="hero-image-placeholder" src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80" alt="Colección Streetwear" style="object-fit: cover; width: 100%; border-radius: var(--radius-xl); box-shadow: 0 0 60px rgba(124, 58, 237, 0.25);">
+        </div>
+      </section>
+
+      <!-- ========== PRODUCTOS ========== -->
+      <section id="products" aria-labelledby="products-title">
+        <div class="section-header">
+          <span class="section-badge">Colección</span>
+          <h2 id="products-title">Lo más nuevo</h2>
+          <p class="section-subtitle">Piezas cuidadosamente seleccionadas para tu estilo.</p>
+        </div>
+
+        <ul id="products-grid" role="list">
+
+          <li class="product-card">
+            <div class="product-image-wrap">
+              <img class="product-image-placeholder" src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=600&q=80" alt="Hoodie Oversized Urban" loading="lazy">
+              <span class="product-tag">Nuevo</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Hoodie Oversized Urban</h3>
+              <p class="product-category">Sudaderas</p>
+              <div class="product-footer">
+                <span class="product-price">$49.99</span>
+                <button class="product-btn" aria-label="Añadir Hoodie Oversized Urban al carrito">Añadir</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="product-card">
+            <div class="product-image-wrap">
+              <img class="product-image-placeholder" src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=600&q=80" alt="Cargo Pants Street" loading="lazy">
+              <span class="product-tag product-tag--sale">-20%</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Cargo Pants Street</h3>
+              <p class="product-category">Pantalones</p>
+              <div class="product-footer">
+                <span class="product-price">$39.99</span>
+                <button class="product-btn" aria-label="Añadir Cargo Pants Street al carrito">Añadir</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="product-card">
+            <div class="product-image-wrap">
+              <img class="product-image-placeholder" src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80" alt="Tee Gráfica Acid" loading="lazy">
+              <span class="product-tag">Nuevo</span>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Tee Gráfica Acid</h3>
+              <p class="product-category">Camisetas</p>
+              <div class="product-footer">
+                <span class="product-price">$24.99</span>
+                <button class="product-btn" aria-label="Añadir Tee Gráfica Acid al carrito">Añadir</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="product-card">
+            <div class="product-image-wrap">
+              <img class="product-image-placeholder" src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=600&q=80" alt="Bomber Jacket Retro" loading="lazy">
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Bomber Jacket Retro</h3>
+              <p class="product-category">Chaquetas</p>
+              <div class="product-footer">
+                <span class="product-price">$69.99</span>
+                <button class="product-btn" aria-label="Añadir Bomber Jacket Retro al carrito">Añadir</button>
+              </div>
+            </div>
+          </li>
+
+        </ul>
+
+        <div id="products-cta">
+          <a href="#" id="view-all-btn">Ver toda la colección</a>
+        </div>
+      </section>
+
+      <!-- ========== CARACTERÍSTICAS ========== -->
+      <section id="features" aria-labelledby="features-title">
+        <div class="section-header">
+          <span class="section-badge">Por qué elegirnos</span>
+          <h2 id="features-title">Más que ropa</h2>
+          <p class="section-subtitle">Un compromiso real con tu estilo y comodidad.</p>
+        </div>
+
+        <ul id="features-grid" role="list">
+
+          <li class="feature-card">
+            <div class="feature-icon" aria-hidden="true">✦</div>
+            <h3 class="feature-title">Materiales premium</h3>
+            <p class="feature-desc">
+              Seleccionamos tejidos de alta calidad que duran más y se sienten mejor
+              en cada uso.
+            </p>
+          </li>
+
+          <li class="feature-card">
+            <div class="feature-icon" aria-hidden="true">⚡</div>
+            <h3 class="feature-title">Envío rápido</h3>
+            <p class="feature-desc">
+              Recibe tu pedido en 24–48 h con seguimiento en tiempo real desde
+              nuestra app.
+            </p>
+          </li>
+
+          <li class="feature-card">
+            <div class="feature-icon" aria-hidden="true">↩</div>
+            <h3 class="feature-title">Devoluciones gratis</h3>
+            <p class="feature-desc">
+              ¿No es lo que esperabas? Devuélvelo sin coste en los primeros 30 días,
+              sin preguntas.
+            </p>
+          </li>
+
+          <li class="feature-card">
+            <div class="feature-icon" aria-hidden="true">♻</div>
+            <h3 class="feature-title">Moda sostenible</h3>
+            <p class="feature-desc">
+              Producción ética y embalaje 100 % reciclado para cuidar el planeta
+              mientras te cuidas tú.
+            </p>
+          </li>
+
+        </ul>
+      </section>
+
+      <!-- ========== TESTIMONIOS ========== -->
+      <section id="testimonials" aria-labelledby="testimonials-title">
+        <div class="section-header">
+          <span class="section-badge">Reviews</span>
+          <h2 id="testimonials-title">Lo que dice la comunidad</h2>
+          <p class="section-subtitle">Miles de clientes ya llevan HYPE.</p>
+        </div>
+
+        <ul id="testimonials-grid" role="list">
+
+          <li class="testimonial-card">
+            <div class="testimonial-rating" aria-label="5 de 5 estrellas">★★★★★</div>
+            <blockquote class="testimonial-text">
+              "El hoodie llegó en dos días y la calidad es increíble. No voy a comprar ropa en otro sitio."
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">MR</div>
+              <div class="testimonial-meta">
+                <strong class="testimonial-name">Marcos R.</strong>
+                <span class="testimonial-location">Madrid, España</span>
+              </div>
+            </footer>
+          </li>
+
+          <li class="testimonial-card">
+            <div class="testimonial-rating" aria-label="5 de 5 estrellas">★★★★★</div>
+            <blockquote class="testimonial-text">
+              "Llevo el cargo pants a todas partes. Comodísimo y la talla es perfecta. ¡Recomendadísimo!"
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">SL</div>
+              <div class="testimonial-meta">
+                <strong class="testimonial-name">Sofía L.</strong>
+                <span class="testimonial-location">Barcelona, España</span>
+              </div>
+            </footer>
+          </li>
+
+          <li class="testimonial-card">
+            <div class="testimonial-rating" aria-label="4 de 5 estrellas">★★★★☆</div>
+            <blockquote class="testimonial-text">
+              "Estética brutal y envío rapidísimo. La devolución también fue muy fácil. Seguiré comprando."
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">JK</div>
+              <div class="testimonial-meta">
+                <strong class="testimonial-name">Julián K.</strong>
+                <span class="testimonial-location">Sevilla, España</span>
+              </div>
+            </footer>
+          </li>
+
+        </ul>
+      </section>
+
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer id="footer">
+      <div id="footer-top">
+
+        <div id="footer-brand">
+          <a href="#hero" id="footer-logo" aria-label="HYPE – Inicio">HYPE</a>
+          <p id="footer-tagline">Viste diferente. Sé auténtico.</p>
+          <nav id="footer-social" aria-label="Redes sociales">
+            <a href="#" aria-label="Instagram de HYPE">Instagram</a>
+            <a href="#" aria-label="TikTok de HYPE">TikTok</a>
+            <a href="#" aria-label="Twitter/X de HYPE">X</a>
+          </nav>
+        </div>
+
+        <nav id="footer-links" aria-label="Secciones del footer">
+
+          <div class="footer-col">
+            <h4 class="footer-col-title">Tienda</h4>
+            <ul role="list">
+              <li><a href="#products">Novedades</a></li>
+              <li><a href="#products">Camisetas</a></li>
+              <li><a href="#products">Sudaderas</a></li>
+              <li><a href="#products">Pantalones</a></li>
+              <li><a href="#products">Chaquetas</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col-title">Ayuda</h4>
+            <ul role="list">
+              <li><a href="#">Envíos y devoluciones</a></li>
+              <li><a href="#">Guía de tallas</a></li>
+              <li><a href="#">Seguimiento de pedido</a></li>
+              <li><a href="#">FAQ</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col" id="contact">
+            <h4 class="footer-col-title">Contacto</h4>
+            <ul role="list">
+              <li><a href="mailto:hola@hype.com">hola@hype.com</a></li>
+              <li><a href="tel:+34600000000">+34 600 000 000</a></li>
+              <li><a href="#">WhatsApp</a></li>
+            </ul>
+          </div>
+
+        </nav>
+      </div>
+
+      <div id="footer-bottom">
+        <p id="footer-copy">&copy; 2026 HYPE. Todos los derechos reservados.</p>
+        <nav id="footer-legal" aria-label="Legal">
+          <a href="#">Privacidad</a>
+          <a href="#">Cookies</a>
+          <a href="#">Términos</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
